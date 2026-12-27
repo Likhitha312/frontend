@@ -113,7 +113,7 @@ export default function Login() {
                 </Button>
               </form>
               <Typography variant="caption" color="text.secondary" sx={{ mt: 2, display: 'block' }}>
-                Default: admin / changeme
+                Default: admin / changeme (v2)
               </Typography>
             </CardContent>
           </Card>
